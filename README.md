@@ -11,10 +11,10 @@
 
 Every day, large quantities of edible food are wasted while many people struggle to access basic meals. **NourishNet** bridges this gap by:
 
-✅ Connecting **restaurants, hotels, and event organizers** with NGOs
-✅ Enabling **volunteers** to assist in food pickup and delivery
-✅ Allowing **NGOs to browse, accept, and manage food donations**
-✅ Reducing food waste and supporting **sustainability goals**
+* ✅ Connecting **restaurants, hotels, and event organizers** with NGOs
+* ✅ Enabling **volunteers** to assist in food pickup and delivery
+* ✅ Allowing **NGOs to browse, accept, and manage food donations**
+* ✅ Reducing food waste and supporting **sustainability goals**
 
 ---
 
@@ -54,7 +54,6 @@ Every day, large quantities of edible food are wasted while many people struggle
 * Node.js
 * Express.js
 * Express Session
-* JWT (for authentication)
 
 ### **Database**
 
