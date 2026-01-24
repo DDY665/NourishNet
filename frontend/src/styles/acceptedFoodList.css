@@ -1,0 +1,73 @@
+/* Wrapper for accepted food section */
+.display2 {
+  margin-top: 8vh;               /* below navbar */
+  padding: 40px 50px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.display2 h1 {
+  font-size: 46px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 35px;
+  color: #333;
+}
+
+/* Grid container */
+.food-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* Food card */
+.food-card {
+  background-color: #2f3e46;
+  color: white;
+  border-radius: 15px;
+  padding: 22px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.food-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* Card title */
+.food-card h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+/* Card text */
+.food-card p {
+  font-size: 16px;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .display2 {
+    padding: 30px 20px;
+  }
+
+  .display2 h1 {
+    font-size: 36px;
+  }
+
+  .food-card h2 {
+    font-size: 20px;
+  }
+
+  .food-card p {
+    font-size: 14px;
+  }
+}

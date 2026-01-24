@@ -1,0 +1,69 @@
+/* Confirmation box wrapper */
+.confirm-code {
+  margin: 40px auto;
+  padding: 30px 40px;
+  width: 420px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.confirm-code h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #2f3e46;
+  font-weight: 700;
+}
+
+/* Input box */
+.confirm-code input {
+  width: 140px;
+  padding: 12px;
+  font-size: 22px;
+  letter-spacing: 6px;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+/* Focus state */
+.confirm-code input:focus {
+  border-color: #00bfae;
+}
+
+/* Submit button */
+.confirm-code button {
+  display: block;
+  margin: 25px auto 10px;
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: #00bfae;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Disabled state */
+.confirm-code button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+/* Hover (only when enabled) */
+.confirm-code button:not(:disabled):hover {
+  background-color: #009f91;
+}
+
+/* Error message */
+.error-message {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #d32f2f;
+  font-weight: 600;
+}

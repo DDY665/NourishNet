@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css?family=Sigmar+One");
+
+/* Page wrapper */
+.fr-main {
+  height: 100vh;
+  background: transparent;
+}
+
+/* Content container */
+.fr-content {
+  position: relative;
+  height: calc(100vh - 8vh); /* below navbar */
+  margin: 4px;
+  border-radius: 30px;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Background video */
+.fr-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+  z-index: -1;
+}
+
+/* Congrats text container */
+.fr-congrats {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 550px;
+  text-align: center;
+}
+
+/* Heading */
+.fr-congrats h1 {
+  color: white;
+  font-size: 50px;
+  font-family: "Sigmar One", cursive;
+  line-height: 1.3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fr-congrats {
+    width: 90%;
+  }
+
+  .fr-congrats h1 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fr-congrats h1 {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Permanent+Marker&family=Rye&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Page base */
+.main {
+    background-color: white;
+    height: 100vh;
+}
+
+/* Content container */
+.content {
+    background-color: #d9d9d9;
+    border-radius: 30px;
+    padding: 40px;
+    height: calc(100vh - 8vh);
+    margin: 4px;
+    overflow-y: auto;
+}
+
+/* Heading */
+#hh1 {
+    font-family: "Rye", serif;
+    font-size: 48px;
+    color: #000;
+}
+
+/* Subtitle */
+.a1 {
+    font-family: "Permanent Marker", serif;
+    font-size: 32px;
+    color: #333;
+}
+
+/* Leads wrapper */
+.leads {
+    margin-top: 40px;
+}
+
+/* Individual contact card */
+.leads1 {
+    background-color: rgb(62, 65, 65);
+    color: white;
+    border-radius: 20px;
+    padding: 25px 35px;
+    width: 70%;
+    font-family: "Lora", serif;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.leads1:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35);
+}
+
+/* Text inside cards */
+.leads1 p {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+/* Bold name */
+.leads1 b {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+/* Spacing between cards */
+.leads1 + br {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .content {
+        padding: 25px;
+    }
+
+    .leads1 {
+        width: 100%;
+        padding: 20px;
+    }
+
+    #hh1 {
+        font-size: 36px;
+    }
+
+    .a1 {
+        font-size: 26px;
+    }
+}
